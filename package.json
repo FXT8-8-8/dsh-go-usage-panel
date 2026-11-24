@@ -1,0 +1,46 @@
+{
+  "name": "dsh-go-usage-panel",
+  "version": "0.1.0",
+  "type": "module",
+  "main": "lib/index.js",
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "engines": {
+    "dsh": ">=0.2.1-rc.2 <0.3.0-0"
+  },
+  "dshGo": {
+    "v": 1,
+    "title": { "zh": "用量", "en": "Usage" },
+    "icon": "coin",
+    "contributes": {
+      "composer.actions": [
+        {
+          "id": "open-usage",
+          "label": { "zh": "用量", "en": "Usage" },
+          "icon": "coin",
+          "effect": { "type": "open", "page": "panel:usage" }
+        }
+      ],
+      "panels": [
+        {
+          "id": "usage",
+          "title": { "zh": "用量", "en": "Usage" },
+          "icon": "coin",
+          "placement": ["session.tab", "features", "chat.panel"]
+        }
+      ]
+    }
+  },
+  "files": ["lib", "cordis.patch.yml", "README.md", "LICENSE"],
+  "description": "合并「用量」与「用量与费用」两个界面：本会话费用、预计下次请求上下文与分项、本对话累计、模型分项、峰谷与余额。",
+  "keywords": ["dsh-go", "dsh-go-plugin", "usage", "token", "cost"],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/FXT8-8-8/dsh-go-usage-panel.git"
+  },
+  "homepage": "https://github.com/FXT8-8-8/dsh-go-usage-panel"
+}
