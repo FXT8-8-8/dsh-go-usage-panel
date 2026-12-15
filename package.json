@@ -1,6 +1,6 @@
 {
   "name": "dsh-go-usage-panel",
-  "version": "0.1.1",
+  "version": "0.1.3",
   "type": "module",
   "main": "lib/index.js",
   "dsh": {
@@ -13,30 +13,57 @@
   },
   "dshGo": {
     "v": 1,
-    "title": { "zh": "用量", "en": "Usage" },
+    "title": {
+      "zh": "用量",
+      "en": "Usage"
+    },
     "icon": "coin",
     "contributes": {
       "composer.actions": [
         {
           "id": "open-usage",
-          "label": { "zh": "用量", "en": "Usage" },
+          "label": {
+            "zh": "用量",
+            "en": "Usage"
+          },
           "icon": "coin",
-          "effect": { "type": "open", "page": "panel:usage" }
+          "effect": {
+            "type": "open",
+            "page": "panel:usage"
+          }
         }
       ],
       "panels": [
         {
           "id": "usage",
-          "title": { "zh": "用量", "en": "Usage" },
+          "title": {
+            "zh": "用量",
+            "en": "Usage"
+          },
           "icon": "coin",
-          "placement": ["session.tab", "features", "chat.panel"]
+          "placement": [
+            "session.tab",
+            "features",
+            "chat.panel"
+          ]
         }
       ]
     }
   },
-  "files": ["lib", "cordis.patch.yml", "README.md", "LICENSE"],
+  "files": [
+    "lib",
+    "cordis.patch.yml",
+    "README.md",
+    "LICENSE"
+  ],
   "description": "合并「用量」与「用量与费用」两个界面：本会话费用、预计下次请求上下文与分项、本对话累计、模型分项、峰谷与余额。",
-  "keywords": ["dsh-go", "dsh-go-plugin", "usage", "token", "cost"],
+  "keywords": [
+    "dsh-go",
+    "dsh-go-plugin",
+    "usage",
+    "token",
+    "cost"
+  ],
   "license": "MIT",
   "repository": {
     "type": "git",
